@@ -1,0 +1,370 @@
+.navbar{
+    display: flex;
+    justify-content: space-around;
+}
+
+.navbardroite{
+    display: flex;
+    gap: 40px;
+}
+
+.Logo{
+    height: auto;
+    width: 150px;
+}
+
+.title{
+    font-family: "Space Grotesk", sans-serif;
+    font-optical-sizing: auto;
+    font-style: Medium;
+    font-weight: 500;
+    font-size: 60px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.parag{
+    font-family: "Space Grotesk", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 20px;
+    line-height: 28px;
+    letter-spacing: 0%;
+}
+
+.table{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.button1{
+    border-radius: 10px;
+    background-color: transparent;
+    padding: 5px 20px;
+}
+
+.button1:hover{
+    background-color: blue;
+    cursor: pointer;
+    border-radius: 15px;
+    transition: 0.3s ease-in-out;
+}
+
+.section{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+
+}
+
+.sectiongauche{
+    width: 40%;
+
+}
+
+.sectiondroite{
+    width: 40%;
+}
+
+.button2{
+    background-color: #191A23;
+    color: white;
+    border-radius: 10px;
+    padding: 15px 30px;
+}
+
+.button2:hover{
+    background-color: blue;
+    cursor: pointer;
+    border-radius: 15px;
+    transition: 0.3s ease-in-out;
+}
+
+.end{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.end img{
+    height: 24px;
+}
+
+.head{
+    display: flex;
+    align-items: center;
+    margin-left: 75px;
+    margin-top: 100px;
+    height: 50px;
+    gap: 20px;
+}
+.services{
+    display: flex;
+    align-items: center;
+    background-color: #B9FF66;
+    width: 170px;
+    height: 50px;
+    border-radius: 7px;
+}
+
+.title1{
+    font-family: "Space Grotesk", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    height: auto;
+    width: 100vh;
+    margin-left: 20px;
+}
+
+.parag1{
+    font-family: "Space Grotesk", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: Regular;
+    line-height: 28px;
+    letter-spacing: 0%;
+}
+
+.card1{
+    display: flex;
+    justify-content: space-between;
+    background-color: #F3F3F3;
+    width: 600px;
+    height: 310px;
+    border-radius: 45px;
+    border-width: 1px;
+    border-color: #191A23;
+    border-width: 10px;
+    box-shadow: 0px 5px 0px 0px #191A23;
+}
+
+.card2{
+    display: flex;
+    justify-content: space-between;
+    background-color: #B9FF66;
+    width: 600px;
+    height: 310px;
+    border-radius: 45px;
+    border-width: 1px;
+    border-color: #191A23;
+    border-width: 10px;
+    box-shadow: 0px 5px 0px 0px #191A23;
+    margin-right: 135px;
+}
+
+.card3{
+    display: flex;
+    justify-content: space-between;
+    background-color: #191A23;
+    width: 600px;
+    height: 310px;
+    border-radius: 45px;
+    border-width: 1px;
+    border-color: #191A23;
+    border-width: 10px;
+    box-shadow: 0px 5px 0px 0px #191A23;
+}
+
+.card4{
+    display: flex;
+    justify-content: space-between;
+    background-color: #F3F3F3;
+    width: 600px;
+    height: 310px;
+    border-radius: 45px;
+    border-width: 1px;
+    border-color: #191A23;
+    border-width: 10px;
+    box-shadow: 0px 5px 0px 0px #191A23;
+    margin-right: 135px;
+}
+
+.card5{
+    display: flex;
+    justify-content: space-between;
+    background-color: #B9FF66;
+    width: 600px;
+    height: 310px;
+    border-radius: 45px;
+    border-width: 1px;
+    border-color: #191A23;
+    border-width: 10px;
+    box-shadow: 0px 5px 0px 0px #191A23;
+}
+
+.card6{
+    display: flex;
+    justify-content: space-between;
+    background-color: #191A23;
+    width: 600px;
+    height: 310px;
+    border-radius: 45px;
+    border-width: 1px;
+    border-color: #191A23;
+    border-width: 10px;
+    box-shadow: 0px 5px 0px 0px #191A23;
+    margin-right: 135px;
+}
+
+.card7{
+    display: flex;
+    justify-content: space-between;
+    background-color: #F3F3F3;
+    width: 1240px;
+    height: 340px;
+    gap: 275px;
+    margin-right: 60px;
+    margin-left: 60px;
+    border-radius: 45px;
+    border-width: 1px;
+    border-color: #191A23;
+    border-width: 10px;
+    box-shadow: 0px 5px 0px 0px #191A23;
+
+}
+
+.page{
+    display: flex;
+    flex-wrap: wrap;
+    justify-items: center;
+    gap: 50px;
+    margin-top: 50px;
+    margin-left: 75px;
+    width: 100%;
+}
+
+.top{
+    font-family: "Space Grotesk", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    margin-left: 20px;
+    margin-top: 30px;
+}
+
+.bottom{
+    display: flex;
+    gap: 10px;
+    width: 50%;
+    margin-top: 110px;
+    margin-left: 50px;
+}
+
+.bottom img{
+    margin-top: 15px;
+    height: 30px;
+    width: 30px;
+}
+
+.rightcard img{
+    height: 200px;
+    width: 200px;
+    margin-right: 35px;
+    margin-top: 60px;
+}
+
+.card1 .top_background{
+    background-color: #B9FF66;
+    margin-left: 30px;
+    margin-top: 30px;
+    border-radius: 10px;
+    margin-right: 100px;
+    width: 255px;
+    height: 90px;
+
+}
+
+.card2 .top_background{
+    background-color: #FFFFFF;
+    margin-left: 30px;
+    margin-top: 30px;
+    border-radius: 10px;
+    width: 255px;
+    height: 90px;
+
+}
+
+.card3 .top_background{
+    background-color: #FFFFFF;
+    margin-left: 30px;
+    margin-top: 30px;
+    border-radius: 10px;
+    width: 255px;
+    height: 90px;
+
+}
+
+.card4 .top_background{
+    background-color: #B9FF66;
+    margin-left: 30px;
+    margin-top: 30px;
+    border-radius: 10px;
+    width: 255px;
+    height: 90px;
+
+}
+
+.card5 .top_background{
+    background-color: #FFFFFF;
+    margin-left: 30px;
+    margin-top: 30px;
+    border-radius: 10px;
+    width: 255px;
+    height: 90px;
+
+}
+
+.card6 .top_background{
+    background-color: #B9FF66;
+    margin-left: 30px;
+    margin-top: 30px;
+    border-radius: 10px;
+    width: 255px;
+    height: 90px;
+}
+
+.line{
+    display: flex;
+    justify-content: space-evenly;
+    width: 100%
+}
+
+.bottompage{
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+    width: 100%;
+}
+
+.card7 h1{
+    font-family: "Space Grotesk", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+}
+
+.card7 button{
+    width: 290px;
+    height: 70px;
+    gap: 10px;
+    padding-top: 20px;
+    padding-right: 35px;
+    padding-bottom: 20px;
+    padding-left: 35px;
+    border-radius: 15px;
+    font-family: Space Grotesk;
+    font-style: Regular;
+    font-size: 19px;
+}
+
+.card7 .leftcard{
+    margin-left: 70px;
+    margin-top: 30px;
+}
+.card7 img{
+    width: 300px;
+    height: 300px;
+    border-width: 1px;
+
+    margin-right: 140px;
+    margin-top: 20px;
+}
